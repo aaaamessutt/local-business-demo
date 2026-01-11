@@ -1,36 +1,75 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Family Dental Clinic - Toronto Landing Page
 
-## Getting Started
+A production-ready lead generation landing page for a family dental clinic in Toronto, ON.
 
-First, run the development server:
+## Quick Start
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Visit [http://localhost:3000](http://localhost:3000)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## What You're Getting
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+A complete, conversion-optimized landing page including:
 
-## Learn More
+- Hero section with clear value proposition
+- Trust indicators and credibility markers
+- 6 dental services showcased
+- Family-focused messaging
+- SEO-ready structure with visible deliverables
+- Working contact form with mailto fallback
+- Strong calls-to-action throughout
+- Fully responsive design
 
-To learn more about Next.js, take a look at the following resources:
+## Deploy to Vercel
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Use the Vercel CLI:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```bash
+npm install -g vercel
+vercel
+```
 
-## Deploy on Vercel
+Or push to GitHub and import the project at [vercel.com](https://vercel.com/new)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Technology Stack
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **Framework**: Next.js 16 (App Router)
+- **Styling**: Tailwind CSS 4
+- **Language**: TypeScript
+- **Deployment**: Optimized for Vercel
+
+## Key Features
+
+- Mobile-first responsive design
+- SEO-optimized metadata and structure
+- Semantic HTML with proper heading hierarchy
+- Clean, professional medical-style design
+- No dependencies on stock photos
+- Fast load times and excellent performance
+- Ready to deploy immediately
+
+## Customization
+
+See [DEPLOYMENT.md](DEPLOYMENT.md) for detailed customization instructions and checklist.
+
+## File Structure
+
+```
+app/
+├── layout.tsx      # SEO metadata and root layout
+├── page.tsx        # Main landing page
+└── globals.css     # Global styles
+```
+
+## Scripts
+
+```bash
+npm run dev     # Start development server
+npm run build   # Build for production
+npm start       # Start production server
+npm run lint    # Run ESLint
+```
